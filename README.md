@@ -170,6 +170,7 @@ Each entry's icon shows its **primary** platform, meaning the agent it's package
 | [Rootly Plugin](https://github.com/Rootly-AI-Labs/rootly-claude-plugin/tree/main/skills) 💰 🎖️                                             | Rootly        | Incident response, handoff, on-call swap & retro workflows (experimental)            | 🤖       |
 | [SRE-Skills](https://github.com/kryptophonik/SRE-Skills/tree/main/.claude/skills)                                                           | @kryptophonik | 41 SRE skills with approval gates: triage, incident command, burn-rate alerts        | 🤖       |
 | [Writing Postmortems](https://github.com/riekelt/technical-writer/tree/main/plugins/technical-writer/skills/writing-postmortems)            | @riekelt      | Blameless postmortem and RCA write-ups                                               | 🤖       |
+| [oncall-skills](https://github.com/aniketatgithub/oncall-skills) | @aniketatgithub | 9 on-call skills with executable checks: change-safety gate, alert triage, rollback call, postmortem lint, ONCALL.md spec | 🤖 |
 
 ---
 
