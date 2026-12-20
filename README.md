@@ -146,6 +146,7 @@ Each entry's icon shows its **primary** platform, meaning the agent it's package
 | [Google Cloud Skills](https://github.com/google/skills/tree/main/skills/cloud) 🎖️ ⭐⭐                                   | Google          | Cloud Logging/Monitoring/Trace queries, SLO alerts & GKE troubleshooting                  | 🤖       |
 | [AWS Observability](https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/core-skills/aws-observability) 🎖️ ⭐⭐ | AWS             | CloudWatch Logs Insights, alarms, X-Ray/ADOT & Application Signals                        | 🤖       |
 | [promql-cli](https://github.com/samber/cc-skills/tree/main/skills/promql-cli) ⭐                                         | @samber         | Run PromQL against Prometheus, Thanos, Mimir & VictoriaMetrics                            | 🤖       |
+| [AlertOnDown SRE Skills](https://github.com/dubeychandan996/alertondown-mcp/tree/main/skills) 🎖️ | @dubeychandan996 | Official `SKILL.md` skills for multi-ASN uptime monitoring, 5-stage HTTP waterfalls & incident triage | 🤖 |
 
 ---
 
